@@ -1,13 +1,11 @@
 # Gaddala Ramesh Babu — Portfolio
 
-A responsive static portfolio for my software and IoT learning projects.
+Responsive portfolio for my software development and IoT projects.
+
+## Live site
+
+https://ramesh0505-alt.github.io/portfolio/
 
 ## Run locally
 
-Open `index.html` in a browser, or run a local static file server:
-
-```bash
-npx serve .
-```
-
-The published site is intended for GitHub Pages at `https://ramesh0505-alt.github.io/portfolio/` after the Pages workflow is enabled and the first deployment succeeds.
+Open `index.html` in a browser. The page is built with HTML, CSS, and a small amount of JavaScript; it has no build step.
